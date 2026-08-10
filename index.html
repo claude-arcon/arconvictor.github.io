@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Victor Arcon — Software Developer &amp; Systems Administrator</title>
+    <meta name="description" content="Portfolio of Victor Arcon, a software developer and systems administrator based in Germany, specializing in Java backend development, database tooling, and Linux systems administration.">
+    <meta property="og:title" content="Victor Arcon — Software Developer &amp; Systems Administrator">
+    <meta property="og:description" content="Backend development, database tooling and systems administration — IHK-certified Fachinformatiker based in Plauen, Germany.">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Set the theme before first paint, so there's no flash of the wrong theme -->
+    <script>
+        (function () {
+            var stored = localStorage.getItem('theme');
+            var theme = stored || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+            document.documentElement.setAttribute('data-theme', theme);
+            // Only hide .reveal elements (see scroll-reveal.js) when JS is actually
+            // available to un-hide them later — otherwise content must stay visible.
+            document.documentElement.classList.add('js');
+        })();
+    </script>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul class="menu">
+                <li class="active"><a href="#home">Home</a><span class="dot"></span></li>
+                <li><a href="#projects-title">Projects</a><span class="dot"></span></li>
+                <li><a href="#contact">Contact</a><span class="dot"></span></li>
+            </ul>
+            <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to light theme" aria-pressed="false">
+                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                </svg>
+                <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container text-center">
+                <p class="eyebrow">~/victor-arcon whoami</p>
+                <p class="hero-name">Hi, I'm Victor Arcon</p>
+                <h1 class="hero-title">Software Developer &amp; Systems Administrator</h1>
+                <p class="hero-bio">From law enforcement in Venezuela to IHK-certified software development in
+                    Germany. I build backend services, database tooling, and the web interfaces on top of them —
+                    with a habit of caring about audit trails, correctness, and things not silently breaking.</p>
+
+                <div class="hero-actions">
+                    <a href="#projects-title" class="btn-signature">View Projects</a>
+                    <a href="#contact" class="btn-outline">Get in Touch</a>
+                </div>
+
+                <div class="hero-socials">
+                    <a class="social-icon" href="https://www.linkedin.com/in/victor-manuel-arcon-perez-0b4314187/?locale=es_ES" aria-label="LinkedIn profile">
+                        <img alt="" src="assets/img/Profile-Images/linkedin.svg" width="26" height="26">
+                    </a>
+                    <a class="social-icon" href="https://github.com/arconvictor" aria-label="GitHub profile">
+                        <img alt="" src="assets/img/Profile-Images/github-brands-solid-full.svg" width="26" height="26">
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <div class="tech-band-container">
+            <ul id="tech-list-original" class="list-unstyled tech-band">
+                <li class="d-flex align-items-center p-4">
+                    <img src="assets/img/Icons-Java/icons8-java-100.png" alt="Java" class="me-2">
+                    <span>Java</span>
+                </li>
+                <li class="d-flex align-items-center p-4">
+                    <img src="assets/img/Icons-SprintBoot/icons8-spring-boot-100-2.png" alt="Spring Boot" class="me-2">
+                    <span>Spring Boot</span>
+                </li>
+                <li class="d-flex align-items-center p-4">
+                    <img src="assets/img/Icons-Confluence/confluence.ico" alt="Confluence" class="me-2">
+                    <span>Confluence</span>
+                </li>
+                <li class="d-flex align-items-center p-4">
+                    <img src="assets/img/Icons-Jira/icons8-jira-100-3.png" alt="Jira" class="me-2">
+                    <span>Jira</span>
+                </li>
+                <li class="d-flex align-items-center p-4">
+                    <img src="assets/img/Icons-HTML/icons8-html-100-2.png" alt="HTML" class="me-2">
+                    <span>HTML</span>
+                </li>
+                <li class="d-flex align-items-center p-4">
+                    <img src="assets/img/Icons-CSS/icons8-css-100-6.png" alt="CSS" class="me-2">
+                    <span>CSS</span>
+                </li>
+                <li class="d-flex align-items-center p-4">
+                    <img src="assets/img/Icons-Bootstraps/icons8-bootstrap-100-2.png" alt="Bootstrap" class="me-2">
+                    <span>Bootstrap</span>
+                </li>
+                <li class="d-flex align-items-center p-4">
+                    <img src="assets/img/Icons-Javascript/icons8-javascript-100 (1).png" alt="JavaScript" class="me-2">
+                    <span>JavaScript</span>
+                </li>
+                <li class="d-flex align-items-center p-4">
+                    <img src="assets/img/Icons-Python/icons8-python-100-2.png" alt="Python" class="me-2">
+                    <span>Python</span>
+                </li>
+                <li class="d-flex align-items-center p-4">
+                    <img src="assets/img/Icons-Oracle/icons8-oracle-100.png" alt="Oracle" class="me-2">
+                    <span>Oracle</span>
+                </li>
+                <li class="d-flex align-items-center p-4">
+                    <img src="assets/img/Icons-MySQL/icons8-mysql-100-5.png" alt="MySQL" class="me-2">
+                    <span>MySQL</span>
+                </li>
+                <li class="d-flex align-items-center p-4">
+                    <img src="assets/img/Icons-Docker/icons8-docker-100.png" alt="Docker" class="me-2">
+                    <span>Docker</span>
+                </li>
+                <li class="d-flex align-items-center p-4">
+                    <img src="assets/img/Icons-GitLab/icons8-gitlab-100-2.png" alt="GitLab" class="me-2">
+                    <span>GitLab</span>
+                </li>
+                <li class="d-flex align-items-center p-4">
+                    <img src="assets/img/Icons-GitHub/icons8-github-100-3.png" alt="GitHub" class="me-2">
+                    <span>GitHub</span>
+                </li>
+                <li class="d-flex align-items-center p-4">
+                    <img src="assets/img/Icons-Linux/icons8-linux-100-3.png" alt="Linux" class="me-2">
+                    <span>Linux</span>
+                </li>
+                <li class="d-flex align-items-center p-4">
+                    <img src="assets/img/Icons-Bash/icons8-bash-100-3.png" alt="Bash" class="me-2">
+                    <span>Bash</span>
+                </li>
+                <li class="d-flex align-items-center p-4">
+                    <img src="assets/img/Icons-Window/icons8-windows-100-2.png" alt="Windows" class="me-2">
+                    <span>Windows</span>
+                </li>
+            </ul>
+        </div>
+
+        <section id="section-of-accordion" class="reveal">
+            <div class="accordion-title">
+                <h3>What I do?</h3>
+            </div>
+            <div class="accordion accordion-custom mx-auto" id="accordionWhatIDo">
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingBackend">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseBackend" aria-expanded="true" aria-controls="collapseBackend">
+                            Backend Development
+                        </button>
+                    </h2>
+                    <div id="collapseBackend" class="accordion-collapse collapse show" aria-labelledby="headingBackend"
+                        data-bs-parent="#accordionWhatIDo">
+                        <div class="accordion-body">
+                            <ul>
+                                <li>Java (Spring Boot, Quarkus)</li>
+                                <li>REST API design &amp; implementation</li>
+                                <li>Database integration (Oracle, MySQL)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingSysadmin">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseSysadmin" aria-expanded="false" aria-controls="collapseSysadmin">
+                            Systems Administration
+                        </button>
+                    </h2>
+                    <div id="collapseSysadmin" class="accordion-collapse collapse" aria-labelledby="headingSysadmin"
+                        data-bs-parent="#accordionWhatIDo">
+                        <div class="accordion-body">
+                            <ul>
+                                <li>Linux &amp; Bash scripting</li>
+                                <li>Docker containerization</li>
+                                <li>Jira &amp; Confluence administration</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header" id="headingWeb">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseWeb" aria-expanded="false" aria-controls="collapseWeb">
+                            Web Development
+                        </button>
+                    </h2>
+                    <div id="collapseWeb" class="accordion-collapse collapse" aria-labelledby="headingWeb"
+                        data-bs-parent="#accordionWhatIDo">
+                        <div class="accordion-body">
+                            <ul>
+                                <li>HTML, CSS, JavaScript, Bootstrap</li>
+                                <li>Single Page Applications &amp; landing pages</li>
+                                <li>Portfolio and business websites</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="reveal">
+            <h3 id="projects-title">My Projects</h3>
+            <div class="projects-grid">
+                <article class="project-card">
+                    <div class="project-card-image">
+                        <img alt="" src="assets/img/Projects-Images/lock.jpg">
+                    </div>
+                    <div class="project-card-body">
+                        <h4 class="project-card-title">DBA Password Rotation Tool</h4>
+                        <p class="project-card-desc">A Java command-line tool for database administrators to
+                            securely rotate passwords for technical database users — the service accounts
+                            applications use to connect to a database. Supports bulk operations from a text file or
+                            direct CLI input, and keeps the database and HashiCorp Vault in sync per user.</p>
+                        <div class="project-card-tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">CLI</span>
+                            <span class="tag">Oracle</span>
+                            <span class="tag">HashiCorp Vault</span>
+                        </div>
+                        <a class="project-card-link" href="https://github.com/arconvictor/password-generator">View on GitHub →</a>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-card-image">
+                        <img alt="" src="assets/img/Projects-Images/database.jpg">
+                    </div>
+                    <div class="project-card-body">
+                        <h4 class="project-card-title">Spured — Auditable Data Versioning</h4>
+                        <p class="project-card-desc">A Java / Quarkus service built for an insurance company to
+                            comply with regulations that prohibit deleting customer records. Instead of deletion, it
+                            versions and hides outdated data from day-to-day operators, while preserving a fully
+                            auditable history — who changed what, and when — accessible only to auditors and DBAs.</p>
+                        <div class="project-card-tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">Quarkus</span>
+                            <span class="tag">Hibernate ORM</span>
+                            <span class="tag">Oracle</span>
+                            <span class="tag">Liquibase</span>
+                        </div>
+                        <a class="project-card-link" href="https://github.com/arconvictor/spured">View on GitHub →</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="skill" class="reveal">
+            <h3>Skills</h3>
+            <div class="skills-grid">
+                <div class="skills-group">
+                    <h4>Languages &amp; Frameworks</h4>
+                    <span class="tag">Java</span>
+                    <span class="tag">Spring Boot</span>
+                    <span class="tag">Quarkus</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">Python</span>
+                </div>
+                <div class="skills-group">
+                    <h4>Infrastructure &amp; Tools</h4>
+                    <span class="tag">Linux</span>
+                    <span class="tag">Docker</span>
+                    <span class="tag">Bash</span>
+                    <span class="tag">Git &amp; GitLab</span>
+                    <span class="tag">Jira &amp; Confluence</span>
+                </div>
+                <div class="skills-group">
+                    <h4>Databases</h4>
+                    <span class="tag">Oracle</span>
+                    <span class="tag">MySQL</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="reveal">
+            <h3>Let's talk</h3>
+            <p class="contact-lede">Currently looking for opportunities in Systems Administration, Support, and
+                Software Development in Germany.</p>
+            <div class="contact-methods">
+                <a class="contact-pill" href="mailto:it@victor-arcon.de">✉ it@victor-arcon.de</a>
+                <a class="contact-pill" href="tel:+4915251070744">☎ +49 152 51070744</a>
+                <span class="contact-pill">📍 Plauen, Sachsen</span>
+            </div>
+            <div class="hero-socials">
+                <a class="social-icon" href="https://www.linkedin.com/in/victor-manuel-arcon-perez-0b4314187/?locale=es_ES" aria-label="LinkedIn profile">
+                    <img alt="" src="assets/img/Profile-Images/linkedin.svg" width="26" height="26">
+                </a>
+                <a class="social-icon" href="https://github.com/arconvictor" aria-label="GitHub profile">
+                    <img alt="" src="assets/img/Profile-Images/github-brands-solid-full.svg" width="26" height="26">
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <small>&copy; 2025 Victor Arcon. All rights reserved. — Built by hand with HTML, CSS &amp; JS.</small>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        crossorigin="anonymous"></script>
+
+    <script>
+        document.querySelectorAll('.menu li a').forEach(link => {
+            link.addEventListener('click', function () {
+                document.querySelectorAll('.menu li').forEach(item => item.classList.remove('active'));
+                this.parentElement.classList.add('active');
+            });
+        });
+    </script>
+
+    <script src="assets/js/tech-band-duplicator.js"></script>
+    <script src="assets/js/theme-toggle.js"></script>
+    <script src="assets/js/scroll-reveal.js"></script>
+</body>
+
+</html>
