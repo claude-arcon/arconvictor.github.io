@@ -196,6 +196,62 @@ nav {
 [data-theme="light"] .theme-toggle .icon-moon { display: inline; }
 
 /* ==========================================================================
+   Language switcher (EN / DE / ES) — real translated content, not machine translation
+   ========================================================================== */
+
+.lang-switch {
+    position: absolute;
+    right: clamp(3.4rem, 4vw + 2.6rem, 5.4rem);
+    top: 50%;
+    transform: translateY(-50%);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.15rem;
+    border: 1px solid var(--border-accent);
+    border-radius: 999px;
+    padding: 3px;
+}
+
+.lang-switch button {
+    border: none;
+    background: transparent;
+    color: var(--text-muted, var(--accent));
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    padding: 4px 8px;
+    border-radius: 999px;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.lang-switch button:hover {
+    color: var(--accent);
+}
+
+.lang-switch button[aria-pressed="true"] {
+    background: var(--accent);
+    color: var(--bg, #000);
+}
+
+/* Every translatable element carries 3 siblings tagged data-i18n="en|de|es".
+   display:contents keeps block-level children (h1, p, li...) rendering
+   normally in their parent's layout, with zero extra box of its own. */
+[data-i18n] { display: none; }
+html[data-lang="en"] [data-i18n="en"] { display: contents; }
+html[data-lang="de"] [data-i18n="de"] { display: contents; }
+html[data-lang="es"] [data-i18n="es"] { display: contents; }
+
+@media (max-width: 640px) {
+    .lang-switch {
+        position: static;
+        transform: none;
+        margin: 0.5rem auto 0;
+        justify-content: center;
+    }
+}
+
+/* ==========================================================================
    Sections (shared container look)
    ========================================================================== */
 
