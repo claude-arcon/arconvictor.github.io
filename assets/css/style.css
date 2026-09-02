@@ -544,8 +544,14 @@ html.js .reveal.is-visible {
 
 .projects-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    grid-template-columns: repeat(2, 1fr);
     gap: 1.5rem;
+}
+
+@media (max-width: 720px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 .project-card {
@@ -580,17 +586,48 @@ html.js .reveal.is-visible {
     transform: scale(1.05);
 }
 
-/* The homelab card uses a labeled vector diagram instead of a photo --
-   object-fit:cover would crop its text at several grid breakpoints
-   (card width/180px ranges roughly 1.55 to 3.0, the diagram is a fixed
-   2.5:1 canvas). contain + a background matching the diagram's own
-   canvas fill keeps every label fully visible with no visible bars. */
-.project-card-image--diagram {
-    background: #05070a;
+/* The homelab card holds a landscape diagram (2.5:1), not a portrait-ish
+   photo -- instead of squeezing it into the same narrow tall slot as the
+   other two cards (which forced either cropping or letterboxing), it
+   spans the full row and lays out image-left/text-right. aspect-ratio
+   matches the SVG's own viewBox (1000x400) exactly, so the image
+   container's height is always derived from its rendered width -- the
+   ratio can never mismatch, so plain object-fit:cover above never has
+   anything to crop. */
+.project-card--wide {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 1.75rem;
+    padding: 1.5rem;
 }
 
-.project-card-image--diagram img {
-    object-fit: contain;
+.project-card--wide .project-card-image {
+    flex: 0 0 55%;
+    height: auto;
+    aspect-ratio: 2.5 / 1;
+    border-radius: 12px;
+}
+
+.project-card--wide .project-card-body {
+    padding: 0;
+}
+
+@media (max-width: 720px) {
+    .project-card--wide {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 0;
+    }
+
+    .project-card--wide .project-card-image {
+        flex: none;
+        border-radius: 0;
+    }
+
+    .project-card--wide .project-card-body {
+        padding: 1.25rem 1.5rem 1.5rem;
+    }
 }
 
 .project-card-body {
