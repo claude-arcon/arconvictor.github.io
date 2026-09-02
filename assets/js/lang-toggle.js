@@ -8,8 +8,8 @@ document.addEventListener('DOMContentLoaded', function () {
     function detectDefault() {
         const stored = localStorage.getItem('lang');
         if (stored && SUPPORTED.includes(stored)) return stored;
-        const nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
-        return SUPPORTED.includes(nav) ? nav : 'en';
+        const nav = (navigator.language || 'de').slice(0, 2).toLowerCase();
+        return SUPPORTED.includes(nav) ? nav : 'de';
     }
 
     function applyLang(lang) {
