@@ -245,6 +245,14 @@ html[data-lang="de"] [data-i18n="de"] { display: contents; }
 html[data-lang="es"] [data-i18n="es"] { display: contents; }
 
 @media (max-width: 640px) {
+    /* .menu + .nav-controls no longer fit on one row once real content
+       widths are involved -- wrap them onto their own centered rows
+       instead of letting them overflow the viewport on both edges. */
+    nav {
+        flex-wrap: wrap;
+        row-gap: 0.75rem;
+    }
+
     .nav-controls {
         position: static;
         transform: none;
