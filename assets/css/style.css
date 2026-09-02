@@ -572,6 +572,19 @@ html.js .reveal.is-visible {
     transform: scale(1.05);
 }
 
+/* The homelab card uses a labeled vector diagram instead of a photo --
+   object-fit:cover would crop its text at several grid breakpoints
+   (card width/180px ranges roughly 1.55 to 3.0, the diagram is a fixed
+   2.5:1 canvas). contain + a background matching the diagram's own
+   canvas fill keeps every label fully visible with no visible bars. */
+.project-card-image--diagram {
+    background: #05070a;
+}
+
+.project-card-image--diagram img {
+    object-fit: contain;
+}
+
 .project-card-body {
     padding: 1.25rem 1.5rem 1.5rem;
     display: flex;
