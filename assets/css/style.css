@@ -596,7 +596,7 @@ html.js .reveal.is-visible {
    anything to crop. */
 .project-card--wide {
     grid-column: 1 / -1;
-    flex-direction: row;
+    flex-direction: row-reverse;
     align-items: flex-start;
     gap: 1.75rem;
     padding: 1.5rem;
