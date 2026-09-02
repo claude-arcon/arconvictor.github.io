@@ -160,11 +160,17 @@ nav {
     color: var(--accent-2);
 }
 
-.theme-toggle {
+.nav-controls {
     position: absolute;
     right: clamp(1rem, 4vw, 3rem);
     top: 50%;
     transform: translateY(-50%);
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.theme-toggle {
     width: 42px;
     height: 42px;
     display: inline-flex;
@@ -183,7 +189,7 @@ nav {
 }
 
 .theme-toggle:active {
-    transform: translateY(-50%) scale(0.94);
+    transform: scale(0.94);
 }
 
 .theme-toggle svg {
@@ -200,10 +206,6 @@ nav {
    ========================================================================== */
 
 .lang-switch {
-    position: absolute;
-    right: clamp(3.4rem, 4vw + 2.6rem, 5.4rem);
-    top: 50%;
-    transform: translateY(-50%);
     display: inline-flex;
     align-items: center;
     gap: 0.15rem;
@@ -243,7 +245,7 @@ html[data-lang="de"] [data-i18n="de"] { display: contents; }
 html[data-lang="es"] [data-i18n="es"] { display: contents; }
 
 @media (max-width: 640px) {
-    .lang-switch {
+    .nav-controls {
         position: static;
         transform: none;
         margin: 0.5rem auto 0;

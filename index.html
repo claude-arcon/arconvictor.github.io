@@ -57,21 +57,23 @@
                 </li>
             </ul>
 
-            <div class="lang-switch" role="group" aria-label="Language / Sprache / Idioma">
-                <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
-                <button type="button" data-lang-btn="de" aria-pressed="false">DE</button>
-                <button type="button" data-lang-btn="es" aria-pressed="false">ES</button>
-            </div>
+            <div class="nav-controls">
+                <div class="lang-switch" role="group" aria-label="Language / Sprache / Idioma">
+                    <button type="button" data-lang-btn="en" aria-pressed="false">EN</button>
+                    <button type="button" data-lang-btn="de" aria-pressed="false">DE</button>
+                    <button type="button" data-lang-btn="es" aria-pressed="false">ES</button>
+                </div>
 
-            <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to light theme" aria-pressed="false">
-                <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <circle cx="12" cy="12" r="4"></circle>
-                    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-                </svg>
-                <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                </svg>
-            </button>
+                <button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to light theme" aria-pressed="false">
+                    <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                    </svg>
+                    <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+            </div>
         </nav>
     </header>
 
@@ -385,6 +387,59 @@
                         </a>
                     </div>
                 </article>
+
+                <article class="project-card">
+                    <div class="project-card-image">
+                        <img alt="" src="assets/img/Projects-Images/homelab-architecture.svg">
+                    </div>
+                    <div class="project-card-body">
+                        <h4 class="project-card-title">
+                            <span data-i18n="en">Two-Node Homelab Infrastructure</span>
+                            <span data-i18n="de">Zwei-Knoten-Homelab-Infrastruktur</span>
+                            <span data-i18n="es">Infraestructura de Homelab de Dos Nodos</span>
+                        </h4>
+                        <p class="project-card-desc">
+                            <span data-i18n="en">A self-hosted homelab across two Proxmox VE nodes running
+                                ~30 LXC containers and VMs — the environment where I practice systems
+                                administration and DevOps work that doesn't show up in a typical junior dev's
+                                day-to-day. Highlights: a highly-available reverse proxy (Keepalived/VRRP,
+                                automatic failover), a firewall segmented per service with explicit
+                                default-deny rules, infrastructure managed with Ansible (dynamic inventory)
+                                and Terraform/OpenTofu, and a full observability stack (Grafana, Loki,
+                                Prometheus) monitoring 40+ internal services.</span>
+                            <span data-i18n="de">Ein selbst gehostetes Homelab auf zwei Proxmox-VE-Knoten
+                                mit ~30 LXC-Containern und VMs — die Umgebung, in der ich Systemadministration
+                                und DevOps-Arbeit übe, die im typischen Junior-Entwickleralltag nicht
+                                vorkommt. Highlights: ein hochverfügbarer Reverse Proxy (Keepalived/VRRP,
+                                automatisches Failover), eine pro Dienst segmentierte Firewall mit expliziten
+                                Default-Deny-Regeln, Infrastrukturverwaltung mit Ansible (dynamisches
+                                Inventar) und Terraform/OpenTofu sowie ein vollständiger Observability-Stack
+                                (Grafana, Loki, Prometheus), der über 40 interne Dienste überwacht.</span>
+                            <span data-i18n="es">Un homelab autoalojado en dos nodos Proxmox VE con ~30
+                                contenedores LXC y VMs — el entorno donde practico administración de sistemas
+                                y trabajo de DevOps que no aparece en el día a día típico de un desarrollador
+                                junior. Puntos destacados: un proxy reverso de alta disponibilidad
+                                (Keepalived/VRRP, failover automático), un firewall segmentado por servicio
+                                con reglas explícitas de denegación por defecto, infraestructura gestionada
+                                con Ansible (inventario dinámico) y Terraform/OpenTofu, y un stack de
+                                observabilidad completo (Grafana, Loki, Prometheus) que monitorea más de 40
+                                servicios internos.</span>
+                        </p>
+                        <div class="project-card-tags">
+                            <span class="tag">Proxmox VE</span>
+                            <span class="tag">Ansible</span>
+                            <span class="tag">Terraform</span>
+                            <span class="tag">Linux</span>
+                            <span class="tag">Docker</span>
+                            <span class="tag">Grafana</span>
+                        </div>
+                        <span class="project-card-link">
+                            <span data-i18n="en">Private infrastructure — architecture above</span>
+                            <span data-i18n="de">Private Infrastruktur — Architektur oben</span>
+                            <span data-i18n="es">Infraestructura privada — arquitectura arriba</span>
+                        </span>
+                    </div>
+                </article>
             </div>
         </section>
 
@@ -438,12 +493,12 @@
                 <span data-i18n="es">Hablemos</span>
             </h3>
             <p class="contact-lede">
-                <span data-i18n="en">Currently looking for opportunities in Systems Administration, Support, and
-                    Software Development in Germany.</span>
-                <span data-i18n="de">Ich suche derzeit Möglichkeiten in Systemadministration, Support und
-                    Softwareentwicklung in Deutschland.</span>
-                <span data-i18n="es">Actualmente busco oportunidades en Administración de Sistemas, Soporte y
-                    Desarrollo de Software en Alemania.</span>
+                <span data-i18n="en">Currently looking for Backend Development roles in Germany — with Systems
+                    Administration and Support as complementary strengths.</span>
+                <span data-i18n="de">Ich suche derzeit Stellen als Backend-Entwickler in Deutschland — mit
+                    Systemadministration und Support als ergänzenden Stärken.</span>
+                <span data-i18n="es">Actualmente busco puestos de Desarrollo Backend en Alemania — con
+                    Administración de Sistemas y Soporte como fortalezas complementarias.</span>
             </p>
             <div class="contact-methods">
                 <a class="contact-pill" href="mailto:it@victor-arcon.de">✉ it@victor-arcon.de</a>
