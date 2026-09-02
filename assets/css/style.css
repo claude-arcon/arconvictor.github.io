@@ -605,7 +605,7 @@ html.js .reveal.is-visible {
 .project-card--wide .project-card-image {
     flex: 0 0 55%;
     height: auto;
-    aspect-ratio: 2.5 / 1;
+    aspect-ratio: 1000 / 500;
     border-radius: 12px;
 }
 
