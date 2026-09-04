@@ -728,13 +728,12 @@ html.js .reveal.is-visible {
     margin-bottom: 0.75rem;
 }
 
-.skills-group .tag {
-    margin: 0 0.4rem 0.4rem 0;
-    display: inline-block;
-}
-
-.skills-group .tag-pair {
-    margin: 0 0.4rem 0.4rem 0;
+.skills-tags {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.4rem;
+    margin-top: 0.75rem;
 }
 
 /* ==========================================================================
