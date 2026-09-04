@@ -714,9 +714,14 @@ html.js .reveal.is-visible {
    ========================================================================== */
 
 .skills-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
     gap: 1.5rem;
+}
+
+.skills-group {
+    flex: 0 1 auto;
 }
 
 .skills-group h4 {
