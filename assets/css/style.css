@@ -32,7 +32,7 @@
     --text-dim: #55637a;
 
     --accent: #0089a8;
-    --accent-2: #a3168f;
+    --accent-2: #7c4a8f;
     --accent-soft: rgba(0, 137, 168, 0.1);
 
     --border-accent: rgba(0, 137, 168, 0.35);
@@ -654,8 +654,19 @@ html.js .reveal.is-visible {
 .project-card-tags {
     display: flex;
     flex-wrap: wrap;
+    align-items: center;
     gap: 0.4rem;
     margin-bottom: 1.1rem;
+}
+
+.tag-pair {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+.tag-pair .skill-learning-badge {
+    margin-left: 0;
 }
 
 .tag {
@@ -680,6 +691,10 @@ html.js .reveal.is-visible {
     color: var(--text-dim);
     background: transparent;
     white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    line-height: 1;
+    vertical-align: middle;
 }
 
 .project-card-link {
@@ -716,6 +731,10 @@ html.js .reveal.is-visible {
 .skills-group .tag {
     margin: 0 0.4rem 0.4rem 0;
     display: inline-block;
+}
+
+.skills-group .tag-pair {
+    margin: 0 0.4rem 0.4rem 0;
 }
 
 /* ==========================================================================
