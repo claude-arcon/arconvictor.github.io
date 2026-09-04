@@ -668,6 +668,20 @@ html.js .reveal.is-visible {
     background: var(--accent-soft);
 }
 
+.skill-learning-badge {
+    font-family: var(--font-mono);
+    font-size: 0.62rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 0.05rem 0.4rem;
+    margin-left: 0.4rem;
+    border-radius: 999px;
+    border: 1px dashed var(--text-dim);
+    color: var(--text-dim);
+    background: transparent;
+    white-space: nowrap;
+}
+
 .project-card-link {
     margin-top: auto;
     font-family: var(--font-mono);

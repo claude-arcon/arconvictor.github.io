@@ -218,10 +218,20 @@
                 <li class="d-flex align-items-center p-4">
                     <img src="assets/img/Icons-Ansible/simple-icons-ansible.svg" alt="Ansible" class="me-2">
                     <span>Ansible</span>
+                    <span class="skill-learning-badge">
+                        <span data-i18n="en">Learning</span>
+                        <span data-i18n="de">Lernend</span>
+                        <span data-i18n="es">Aprendiendo</span>
+                    </span>
                 </li>
                 <li class="d-flex align-items-center p-4">
                     <img src="assets/img/Icons-Grafana/simple-icons-grafana.svg" alt="Grafana" class="me-2">
                     <span>Grafana</span>
+                    <span class="skill-learning-badge">
+                        <span data-i18n="en">Learning</span>
+                        <span data-i18n="de">Lernend</span>
+                        <span data-i18n="es">Aprendiendo</span>
+                    </span>
                 </li>
                 <li class="d-flex align-items-center p-4">
                     <img src="assets/img/Icons-Proxmox/simple-icons-proxmox.svg" alt="Proxmox VE" class="me-2">
@@ -427,31 +437,36 @@
                             <span data-i18n="es">Infraestructura de Homelab de Dos Nodos</span>
                         </h4>
                         <p class="project-card-desc">
-                            <span data-i18n="en">A self-hosted homelab across two Proxmox VE nodes running
-                                ~30 LXC containers and VMs — the environment where I practice systems
-                                administration and DevOps work that doesn't show up in a typical junior dev's
-                                day-to-day. Highlights: a highly-available reverse proxy (Keepalived/VRRP,
+                            <span data-i18n="en">A self-hosted homelab I designed across two Proxmox VE
+                                nodes, built up piece by piece rather than all at once — the environment
+                                where I practice systems administration and DevOps work that doesn't show
+                                up in a typical junior dev's day-to-day, running ~30 LXC containers and VMs
+                                today. Highlights so far: a highly-available reverse proxy (Keepalived/VRRP,
                                 automatic failover), a firewall segmented per service with explicit
-                                default-deny rules, infrastructure managed with Ansible (dynamic inventory),
-                                and a full observability stack (Grafana, Loki,
-                                Prometheus) monitoring 40+ internal services.</span>
-                            <span data-i18n="de">Ein selbst gehostetes Homelab auf zwei Proxmox-VE-Knoten
-                                mit ~30 LXC-Containern und VMs — die Umgebung, in der ich Systemadministration
-                                und DevOps-Arbeit übe, die im typischen Junior-Entwickleralltag nicht
-                                vorkommt. Highlights: ein hochverfügbarer Reverse Proxy (Keepalived/VRRP,
+                                default-deny rules, infrastructure automation with Ansible (dynamic
+                                inventory — still deepening my hands-on experience here), and an
+                                observability stack (Grafana, Loki, Prometheus) monitoring 40+ internal
+                                services.</span>
+                            <span data-i18n="de">Ein von mir entworfenes Homelab auf zwei Proxmox-VE-Knoten,
+                                Stück für Stück aufgebaut statt auf einen Schlag — die Umgebung, in der ich
+                                Systemadministration und DevOps-Arbeit übe, die im typischen
+                                Junior-Entwickleralltag nicht vorkommt, aktuell mit ~30 LXC-Containern und
+                                VMs. Bisherige Highlights: ein hochverfügbarer Reverse Proxy (Keepalived/VRRP,
                                 automatisches Failover), eine pro Dienst segmentierte Firewall mit expliziten
-                                Default-Deny-Regeln, Infrastrukturverwaltung mit Ansible (dynamisches
-                                Inventar) sowie ein vollständiger Observability-Stack
-                                (Grafana, Loki, Prometheus), der über 40 interne Dienste überwacht.</span>
-                            <span data-i18n="es">Un homelab autoalojado en dos nodos Proxmox VE con ~30
-                                contenedores LXC y VMs — el entorno donde practico administración de sistemas
-                                y trabajo de DevOps que no aparece en el día a día típico de un desarrollador
-                                junior. Puntos destacados: un proxy reverso de alta disponibilidad
+                                Default-Deny-Regeln, Infrastrukturautomatisierung mit Ansible (dynamisches
+                                Inventar — hier vertiefe ich meine praktische Erfahrung noch), sowie ein
+                                Observability-Stack (Grafana, Loki, Prometheus), der über 40 interne Dienste
+                                überwacht.</span>
+                            <span data-i18n="es">Un homelab diseñado por mí en dos nodos Proxmox VE,
+                                construido de a poco en vez de todo de una vez — el entorno donde practico
+                                administración de sistemas y trabajo de DevOps que no aparece en el día a
+                                día típico de un desarrollador junior, hoy con ~30 contenedores LXC y VMs.
+                                Puntos destacados hasta ahora: un proxy reverso de alta disponibilidad
                                 (Keepalived/VRRP, failover automático), un firewall segmentado por servicio
-                                con reglas explícitas de denegación por defecto, infraestructura gestionada
-                                con Ansible (inventario dinámico), y un stack de
-                                observabilidad completo (Grafana, Loki, Prometheus) que monitorea más de 40
-                                servicios internos.</span>
+                                con reglas explícitas de denegación por defecto, automatización de
+                                infraestructura con Ansible (inventario dinámico — todavía profundizando mi
+                                experiencia práctica acá), y un stack de observabilidad (Grafana, Loki,
+                                Prometheus) que monitorea más de 40 servicios internos.</span>
                         </p>
                         <div class="project-card-tags">
                             <span class="tag">Proxmox VE</span>
